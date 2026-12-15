@@ -1,12 +1,17 @@
 ### Hi, I'm Gabriele Martorano 👋
 
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-gabrielemartorano04.github.io-d95d16?style=flat-square)](https://gabrielemartorano04.github.io/)
+[![MSc CS & Eng](https://img.shields.io/badge/MSc_CS_%26_Eng-Politecnico_di_Milano-111318?style=flat-square)](https://www.linkedin.com/in/gabrielemartorano/)
+[![Smart Wearables](https://img.shields.io/badge/Program-Smart_Wearables_×_EssilorLuxottica-262a34?style=flat-square)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gabrielemartorano-3f4654?style=flat-square)](https://www.linkedin.com/in/gabrielemartorano/)
 
 🌐 **Portfolio:** [gabrielemartorano04.github.io](https://gabrielemartorano04.github.io/)
 
 MSc Computer Science & Engineering student at **Politecnico di Milano** (GPA 25.78/30) · **Interdisciplinary Program in Smart Wearable Technologies** (with **EssilorLuxottica**) · Exchange alumnus at **Ontario Tech University** (Canada).
 
 I focus on **Applied AI & Computer Vision**, **Smart Wearables & Embedded Sensor Systems**, and **Autonomous Vehicles / Motorsport Systems**.
+
+---
 
 ### Highlights & Selected Projects
 
@@ -22,3 +27,11 @@ I focus on **Applied AI & Computer Vision**, **Smart Wearables & Embedded Sensor
 *Also built:* **Vision-Only ACC & AEB Autonomous Driving Pipeline** (Python, YOLOv8n + BoT-SORT, nuScenes -84% depth error, 10/10 MetaDrive collision-free, MATLAB 93° phase margin stability).
 
 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/gabrielemartorano) · `gabrielemartorano04@gmail.com`
+
+---
+
+<p align="center">
+  Portfolio: <a href="https://gabrielemartorano04.github.io/"><strong>gabrielemartorano04.github.io</strong></a> ·
+  <a href="https://www.linkedin.com/in/gabrielemartorano/">LinkedIn</a> ·
+  <a href="mailto:gabrielemartorano04@gmail.com">Email</a>
+</p>
